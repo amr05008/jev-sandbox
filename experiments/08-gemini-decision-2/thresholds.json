@@ -1,0 +1,6 @@
+{
+  "production": { "source": 0.5, "clear": 0.2, "list": 0.8 },
+  "jev-1.14-tuned": { "source": 0.5, "clear": 0.3, "list": 0.7 },
+  "frozen": "2026-12-16T10:34:23Z",
+  "note": "production's cutoffs were frozen before the first Gemini test run; the 1.14 variant was chosen on dev only, before any Jev 1.14 test call"
+}
